@@ -1,0 +1,14 @@
+# Inputs personales de Advent of Code (no se deben publicar)
+input*.txt
+**/input*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
